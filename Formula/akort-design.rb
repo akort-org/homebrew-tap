@@ -5,25 +5,25 @@ class AkortDesign < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/akort-org/akort-design/releases/download/v1.3.0/akort-design-v1.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "45a88c6865b4e032a527c6e51d7a2727941b364b56db8e5bed5beb70138693a4"
+      url "https://github.com/akort-org/akort-design/releases/download/v1.4.0/akort-design-v1.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "003548bed4f06518f4c05fa520a13ba07a7d3911724336051c5cc485c3ac4780"
     end
 
     on_intel do
-      url "https://github.com/akort-org/akort-design/releases/download/v1.3.0/akort-design-v1.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "948507ef72db19bbe29357b07d6032e61030829b6b17d87e2bc7f24fd6f44aa3"
+      url "https://github.com/akort-org/akort-design/releases/download/v1.4.0/akort-design-v1.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d393f474965298879b0aece6e80cc21c7a3fde50a114d70b980315e55ff4fc78"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/akort-org/akort-design/releases/download/v1.3.0/akort-design-v1.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5dbaafe9930e8b9da2bd278c5d5821d3c6ca6ab898a1ba8eab117f3aa63d950f"
+      url "https://github.com/akort-org/akort-design/releases/download/v1.4.0/akort-design-v1.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "22b8315ab06fec4e9e19aa6342d2e8f639f8f2f9f4175af22475bb47c48818ec"
     end
 
     on_intel do
-      url "https://github.com/akort-org/akort-design/releases/download/v1.3.0/akort-design-v1.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "327ffcd2e6638e3cf9e4e49059edfd0526400b07e2dfb8b27cd09e475adfb173"
+      url "https://github.com/akort-org/akort-design/releases/download/v1.4.0/akort-design-v1.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ffcd44f083698baf92f9a9ead5fea46ef877f59e660fdff1d374e77d7c498c37"
     end
   end
 
